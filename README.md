@@ -24,7 +24,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Ciência da Computação** e atuo com **automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
+Sou **Profissional de TI** e atuo com **automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
 
 No dia a dia uso **Java, Maven, Selenium e JUnit** sobre o framework corporativo de automação, **pipelines YAML no Azure DevOps**, validação de APIs e consultas **SQL em Oracle**, além de geração de evidências para o ALM Octane. De agosto a dezembro de 2026 fiz mais de 230 commits em 13 repositórios de automação, estabilizei cenários que dependem de pagamentos, de CRM desktop em Java e de vários sistemas integrados, e triei 16 pipelines de uma só vez separando falhas de código de falhas de ambiente — com relatório de causa raiz e plano de ação.
 
