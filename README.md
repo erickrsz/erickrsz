@@ -3,7 +3,7 @@
 # Olá, eu sou o Erick! 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Estagi%C3%A1rio+de+QA+%26+Automa%C3%A7%C3%A3o+%F0%9F%92%BB;Java+%E2%80%A2+Selenium+%E2%80%A2+Azure+DevOps;IA+aplicada+a+testes+%E2%80%A2+Cyber+Security;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%94+UNIP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=QA+%26+Automa%C3%A7%C3%A3o+de+Testes+%F0%9F%92%BB;Java+%E2%80%A2+Selenium+%E2%80%A2+Azure+DevOps;IA+aplicada+a+testes+%E2%80%A2+Cyber+Security;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%F0%9F%8E%93" alt="Typing SVG" />
 </a>
 
 <p>
@@ -24,13 +24,13 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Ciência da Computação** na UNIP (8º período) e atuo como **estagiário de automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
+Sou estudante de **Ciência da Computação** e atuo com **automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
 
 No dia a dia uso **Java, Maven, Selenium e JUnit** sobre o framework corporativo de automação, **pipelines YAML no Azure DevOps**, validação de APIs e consultas **SQL em Oracle**, além de geração de evidências para o ALM Octane. De agosto a dezembro de 2026 fiz mais de 230 commits em 13 repositórios de automação, estabilizei cenários que dependem de pagamentos, de CRM desktop em Java e de vários sistemas integrados, e triei 16 pipelines de uma só vez separando falhas de código de falhas de ambiente — com relatório de causa raiz e plano de ação.
 
 Gosto de transformar tarefa repetitiva em automação confiável. Uso **IA generativa** praticamente todos os dias úteis (GitHub Copilot CLI, servidores MCP, agentes de automação de navegador), construí um MCP Server de revisão de código em Python com histórico em SQLite e dashboard em Next.js, e automatizo até rotinas administrativas, como apontamento de horas e bases de conhecimento.
 
-Minha origem técnica é em **segurança**: estagiei em Cibersegurança na CSN (2023–2025), com monitoramento e análise de eventos (N1), resposta a incidentes e gestão de identidades e acessos, usando Microsoft Defender for Endpoint, Sentinel, Entra ID e Acesso Condicional. Meu objetivo é unir engenharia de software, automação e segurança, na direção de **DevSecOps**.
+Minha origem técnica é em **segurança**: atuei em Cibersegurança na CSN (2023–2025), com monitoramento e análise de eventos (N1), resposta a incidentes e gestão de identidades e acessos, usando Microsoft Defender for Endpoint, Sentinel, Entra ID e Acesso Condicional. Meu objetivo é unir engenharia de software, automação e segurança, na direção de **DevSecOps**.
 
 Fora do trabalho: **TCC em IoT + Machine Learning para agricultura de precisão** (ESP32, MQTT e Elastic Net), um projeto de extensão sobre segurança digital e cidadania online, e estudo contínuo de TypeScript, Git/GitHub e lógica de programação.
 
@@ -39,7 +39,7 @@ Fora do trabalho: **TCC em IoT + Machine Learning para agricultura de precisão*
 - 🧪 **QA & Automação:** testes E2E, de API e de banco de dados · Java, Selenium, JUnit, Maven · Azure DevOps (pipelines YAML) · SQL/Oracle
 - 🤖 **IA aplicada:** GitHub Copilot CLI, servidores MCP e agentes de automação · Python e TypeScript para ferramentas e estudos
 - 🛡️ **Segurança:** Microsoft Defender for Endpoint, Sentinel, Entra ID, resposta a incidentes e LGPD · foco em DevSecOps
-- 🎓 **Formação:** Ciência da Computação (UNIP, 8º período) · TCC em IoT + Machine Learning para agricultura de precisão
+- 🎓 **Formação:** Ciência da Computação · TCC em IoT + Machine Learning para agricultura de precisão
 - 📍 **Localização:** São Paulo, SP
 
 ---
