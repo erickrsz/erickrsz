@@ -26,7 +26,7 @@
 
 Sou **Profissional de TI** e atuo com **automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
 
-No dia a dia uso **Java, Maven, Selenium e JUnit** sobre o framework corporativo de automação, **pipelines YAML no Azure DevOps**, validação de APIs e consultas **SQL em Oracle**, além de geração de evidências para o ALM Octane. De agosto a dezembro de 2026 fiz mais de 230 commits em 13 repositórios de automação, estabilizei cenários que dependem de pagamentos, de CRM desktop em Java e de vários sistemas integrados, e triei 16 pipelines de uma só vez separando falhas de código de falhas de ambiente — com relatório de causa raiz e plano de ação.
+No dia a dia uso **Java, Maven, Selenium e JUnit** sobre o framework corporativo de automação, **pipelines YAML no Azure DevOps**, validação de APIs e consultas **SQL em Oracle**. De agosto a dezembro de 2026 fiz mais de 230 commits em 13 repositórios de automação, estabilizei cenários que dependem de pagamentos, de CRM desktop em Java e de vários sistemas integrados, e triei 16 pipelines de uma só vez separando falhas de código de falhas de ambiente — com relatório de causa raiz e plano de ação.
 
 Gosto de transformar tarefa repetitiva em automação confiável. Uso **IA generativa** praticamente todos os dias úteis (GitHub Copilot CLI, servidores MCP, agentes de automação de navegador), construí um MCP Server de revisão de código em Python com histórico em SQLite e dashboard em Next.js, e automatizo até rotinas administrativas, como apontamento de horas e bases de conhecimento.
 
@@ -82,24 +82,24 @@ Fora do trabalho: **TCC em IoT + Machine Learning para agricultura de precisão*
       <a href="https://github.com/erickrsz/Guia-Seg-Digital">🔗 Ver repositório</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧠 mcp-graph-workflow</h3>
-      <p>Ferramenta CLI local-first que converte documentos PRD em grafos de execução persistentes (SQLite) para fluxos de trabalho com agentes de IA.</p>
-      <p><code>TypeScript</code> <code>Go</code> <code>SQLite</code> <code>MCP</code></p>
-      <a href="https://github.com/erickrsz/mcp-graph-workflow">🔗 Ver repositório</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>🚗 Calculadora de Emissão de Carbono</h3>
       <p>Script em Python que estima créditos de carbono a partir da mobilidade urbana — metrô, ônibus, moto, carro e voos.</p>
       <p><code>Python</code></p>
       <a href="https://github.com/erickrsz/emissaocarbono">🔗 Ver repositório</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🐍 Jogo da Cobrinha</h3>
       <p>O clássico Snake feito em Python com Pygame: pontuação em tempo real, tela de game over e reinício rápido.</p>
       <p><code>Python</code> <code>Pygame</code></p>
       <a href="https://github.com/erickrsz/jogo_cobrinha">🔗 Ver repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📂 Outros repositórios</h3>
+      <p>Explore todos os projetos e estudos no meu GitHub.</p>
+      <br/>
+      <a href="https://github.com/erickrsz?tab=repositories">🔗 Ver todos os repositórios</a>
     </td>
   </tr>
 </table>
