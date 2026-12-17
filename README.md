@@ -3,7 +3,7 @@
 # Olá, eu sou o Erick! 👋
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Estagi%C3%A1rio+de+QA+na+Vivo+%F0%9F%92%BB;Java+%E2%80%A2+Selenium+%E2%80%A2+Azure+DevOps;IA+aplicada+a+testes+%E2%80%A2+Cyber+Security;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%94+UNIP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Estagi%C3%A1rio+de+QA+%26+Automa%C3%A7%C3%A3o+%F0%9F%92%BB;Java+%E2%80%A2+Selenium+%E2%80%A2+Azure+DevOps;IA+aplicada+a+testes+%E2%80%A2+Cyber+Security;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%E2%80%94+UNIP" alt="Typing SVG" />
 </a>
 
 <p>
@@ -13,6 +13,9 @@
   <a href="https://github.com/erickrsz?tab=followers">
     <img src="https://img.shields.io/github/followers/erickrsz?label=Seguidores&style=for-the-badge&color=2F81F7&logo=github&cacheSeconds=3600" alt="Seguidores" />
   </a>
+  <a href="https://www.linkedin.com/in/erickrochas">
+    <img src="https://img.shields.io/badge/LinkedIn-Erick%20Rocha%20Souza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 </div>
@@ -21,7 +24,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de **Ciência da Computação** na UNIP (8º período) e **estagiário de automação de testes** na Vivo (Telefônica Brasil) desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que as jornadas comerciais da operadora — Fibra Lite, Vivo Next, B2C Móvel e vendas B2B/B2C — funcionem do clique do cliente até os sistemas de retaguarda.
+Sou estudante de **Ciência da Computação** na UNIP (8º período) e atuo como **estagiário de automação de testes (QA)** desde setembro de 2025. Meu trabalho é garantir, com testes automatizados de ponta a ponta, que jornadas comerciais B2B e B2C funcionem do clique do cliente até os sistemas de retaguarda.
 
 No dia a dia uso **Java, Maven, Selenium e JUnit** sobre o framework corporativo de automação, **pipelines YAML no Azure DevOps**, validação de APIs e consultas **SQL em Oracle**, além de geração de evidências para o ALM Octane. De agosto a dezembro de 2026 fiz mais de 230 commits em 13 repositórios de automação, estabilizei cenários que dependem de pagamentos, de CRM desktop em Java e de vários sistemas integrados, e triei 16 pipelines de uma só vez separando falhas de código de falhas de ambiente — com relatório de causa raiz e plano de ação.
 
@@ -138,6 +141,9 @@ Fora do trabalho: **TCC em IoT + Machine Learning para agricultura de precisão*
 
   <a href="mailto:erickrocha.souza7@gmail.com">
     <img src="https://img.shields.io/badge/Vamos%20conversar%3F-E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Entre em contato" />
+  </a>
+  <a href="https://www.linkedin.com/in/erickrochas">
+    <img src="https://img.shields.io/badge/LinkedIn-Erick%20Rocha%20Souza-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
 </div>
